@@ -1,11 +1,11 @@
 {
-  "name": "@aakarsh-sasi/memory-bank-mcp",
+  "name": "@iflow-mcp/aakarsh-sasi-memory-bank-mcp",
   "version": "1.1.4",
   "description": "MCP Server for managing Memory Bank with remote server support",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "memory-bank-mcp": "build/index.js"
+    "aakarsh-sasi-memory-bank-mcp": "build/index.js"
   },
   "scripts": {
     "clean": "rm -rf build",
